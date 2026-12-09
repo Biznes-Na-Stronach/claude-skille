@@ -1,0 +1,14 @@
+{
+  "name": "bns-skille",
+  "description": "Skille Biznes Na Stronach do Claude",
+  "owner": {
+    "name": "Biznes Na Stronach"
+  },
+  "plugins": [
+    {
+      "name": "realizacja-strony",
+      "source": "./plugins/realizacja-strony",
+      "description": "Realizacja strony dla klienta w WordPressie i Elementorze: od transkrypcji warsztatu do zbudowanej strony, w 10 krokach."
+    }
+  ]
+}
